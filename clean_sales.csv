@@ -1,0 +1,6 @@
+order_id,product,price,status
+101,Teclado Mecanico,55,completed
+103,Monitor 4K,320,completed
+104,PS5,500,uncompleted
+105,XBOX360,100,completed
+106,web_cam,50,uncompleted
